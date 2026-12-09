@@ -4,7 +4,7 @@
   🎧 <a href="https://platform.mureka.ai/skyaudio">SkyAudio API (EN)</a> ·
   🎧 <a href="https://platform.mureka.cn/skyaudio">SkyAudio API (CN)</a> ·
   📄 <a href="https://arxiv.org/pdf/2612.11830">Paper</a> ·
-  🤗 <a href="https://huggingface.co/datasets/Skywork/SkyAudio-EditBench">Hugging Face Dataset</a>
+  🤗 <a href="https://huggingface.co/datasets/Skywork/SkyAudio-EditBench">Hugging Face Dataset (coming)</a>
 </p>
 
 https://github.com/user-attachments/assets/524d59ac-18c7-47d0-b59d-b0618b28392f

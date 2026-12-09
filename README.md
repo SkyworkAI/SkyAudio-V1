@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/524d59ac-18c7-47d0-b59d-b0618b28392f
 
 ## 📰 News
 
-- **Dec 8, 2026** · 🚀 Introducing **SkyAudio-V1** for full-scene audio understanding, generation, and editing, alongside [SkyAudio-EditBench](#skyaudio-editbench).
+- **Dec 9, 2026** · 🚀 Introducing **SkyAudio-V1** for full-scene audio understanding, generation, and editing, alongside [SkyAudio-EditBench](#skyaudio-editbench).
 
 ## Introduction
 
@@ -67,13 +67,13 @@ First, install the dataset tools. This also creates `work/evaluation.env` for lo
 bash setup.sh data
 ```
 
-Sign in to Hugging Face with an account that can access the [dataset](https://huggingface.co/datasets/Skywork/SkyAudio-EditBench), or set `HF_TOKEN` for that account. If you already have a local dataset snapshot, set `DATASET_DIR` in `work/evaluation.env` to its absolute path. Then prepare the input audio and editing instructions.
+Run the command below to download the [public dataset](https://huggingface.co/datasets/Skywork/SkyAudio-EditBench) and prepare the input audio and editing instructions. If you already have a local copy, set `DATASET_DIR` in `work/evaluation.env` to its absolute path before running the command.
 
 ```bash
 bash prepare.sh
 ```
 
-The script prints the paths to two request lists. Use `omni.jsonl` for all 2,220 edits, or `metrics.jsonl` if you only want the 1,306 edits with quantitative annotations. Generating the full list once gives you the audio for both evaluations.
+The script prints the paths to two request lists. To run both evaluations, generate the 2,220 edits in `omni.jsonl` once. Both evaluators use the same outputs. If you only want quantitative metrics, generate the 1,306 edits in `metrics.jsonl`.
 
 ##### Generate and save the edited audio
 

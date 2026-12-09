@@ -1,0 +1,217 @@
+{
+  "T1-07": {
+    "native_channels": true,
+    "spatial_balance": true
+  },
+  "T1-08": {
+    "native_channels": true
+  },
+  "T1-09": {
+    "native_channels": true,
+    "spatial_balance": true
+  },
+  "T1-10": {
+    "native_channels": true,
+    "spatial_balance": true
+  },
+  "T1-11": {
+    "native_channels": true
+  },
+  "T2-01": {
+    "operation": "overlay",
+    "content_edit": true
+  },
+  "T2-02": {
+    "operation": "overlay",
+    "content_edit": true
+  },
+  "T2-03": {
+    "content_edit": true
+  },
+  "T2-04": {
+    "operation": "suppress_event",
+    "content_edit": true
+  },
+  "T2-05": {
+    "operation": "suppress_event",
+    "content_edit": true
+  },
+  "T2-06": {
+    "content_edit": true
+  },
+  "T2-07": {
+    "content_edit": true
+  },
+  "T2-08": {
+    "content_edit": true
+  },
+  "T2-09": {
+    "content_edit": true
+  },
+  "T2-10": {
+    "content_edit": true
+  },
+  "T2-11": {
+    "content_edit": true
+  },
+  "T2-12": {
+    "content_edit": true
+  },
+  "T2-13": {
+    "operation": "replace_event",
+    "content_edit": true
+  },
+  "T2-14": {
+    "operation": "replace_event",
+    "content_edit": true
+  },
+  "T2-15": {
+    "content_edit": true
+  },
+  "T2-16": {
+    "content_edit": true
+  },
+  "T2-17": {
+    "content_edit": true
+  },
+  "T3-01": {
+    "operation": "event_gain"
+  },
+  "T3-02": {
+    "operation": "event_positions"
+  },
+  "T3-03": {
+    "operation": "replace_event"
+  },
+  "T4-02": {
+    "content_edit": true
+  },
+  "T4-03": {
+    "content_edit": true
+  },
+  "T4-04": {
+    "content_edit": true
+  },
+  "T4-06": {
+    "content_edit": true
+  },
+  "T4-07": {
+    "content_edit": true
+  },
+  "T4-08": {
+    "content_edit": true
+  },
+  "T4-10": {
+    "content_edit": true,
+    "check_retained_material": true
+  },
+  "T4-11": {
+    "content_edit": true,
+    "check_retained_material": true
+  },
+  "T4-12": {
+    "content_edit": true,
+    "check_retained_material": true
+  },
+  "T4-14-0": {
+    "content_edit": true
+  },
+  "T4-14-1": {
+    "content_edit": true
+  },
+  "T4-15": {
+    "content_edit": true
+  },
+  "T4-17": {
+    "content_edit": true
+  },
+  "T7-01": {
+    "operation": "insert_speech",
+    "content_edit": true
+  },
+  "T7-05": {
+    "content_edit": true
+  },
+  "T7-06": {
+    "operation": "splice_delete",
+    "content_edit": true,
+    "check_retained_material": true
+  },
+  "T7-09": {
+    "content_edit": true
+  },
+  "T7-10": {
+    "operation": "replace_speech",
+    "content_edit": true
+  },
+  "T7-11": {
+    "operation": "extract",
+    "content_edit": true
+  },
+  "T8-03": {
+    "neutral_scale": true,
+    "level_or_rate": true
+  },
+  "T8-04": {
+    "neutral_scale": true
+  },
+  "T8-07": {
+    "neutral_scale": true,
+    "level_or_rate": true
+  },
+  "T9-01": {
+    "operation": "insert_speech",
+    "content_edit": true
+  },
+  "T9-02": {
+    "content_edit": true
+  },
+  "T9-03": {
+    "operation": "splice_delete",
+    "content_edit": true,
+    "check_retained_material": true
+  },
+  "T9-04": {
+    "content_edit": true
+  },
+  "T9-05": {
+    "operation": "replace_speech",
+    "content_edit": true
+  },
+  "T9-06": {
+    "content_edit": true
+  },
+  "T9-08": {
+    "operation": "replace_speech",
+    "content_edit": true
+  },
+  "T9-09": {
+    "operation": "extract",
+    "content_edit": true,
+    "check_retained_material": true
+  },
+  "T9-10": {
+    "content_edit": true
+  },
+  "T9-11": {
+    "operation": "replace_speech",
+    "content_edit": true
+  },
+  "bright": {
+    "attribute": "brighter"
+  },
+  "lyrics": {
+    "content_edit": true
+  },
+  "pitch": {
+    "attribute": "pitch_ratio",
+    "neutral_scale": true
+  },
+  "tempo": {
+    "attribute": "tempo_ratio",
+    "neutral_scale": true
+  },
+  "warm": {
+    "attribute": "warmer"
+  }
+}

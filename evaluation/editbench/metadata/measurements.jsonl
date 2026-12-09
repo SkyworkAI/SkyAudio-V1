@@ -1,0 +1,1306 @@
+{"row_number": "1", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.0, 13.5], "parameters": {}}]}}
+{"row_number": "2", "metrics": ["CER"], "params": {}}
+{"row_number": "3", "metrics": ["WER"], "params": {}}
+{"row_number": "5", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "6", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "8", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "9", "metrics": ["CER"], "params": {}}
+{"row_number": "10", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 14.839, "semitones": -2}}
+{"row_number": "11", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "12", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "13", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "14", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "15", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "16", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "17", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "18", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "19", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "20", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "21", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "22", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "23", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "24", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "25", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "26", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "27", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "28", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "29", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "30", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "31", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "32", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "33", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "34", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "35", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "36", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "37", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "38", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "39", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "40", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "41", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "42", "metrics": ["CER"], "params": {}}
+{"row_number": "44", "metrics": ["CER"], "params": {}}
+{"row_number": "46", "metrics": ["WER"], "params": {}}
+{"row_number": "47", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [4.09, 9.45], "parameters": {"highpass_hz": 300.0, "lowpass_hz": 3750.0}}, {"region": [10.45, 16.36], "parameters": {"highpass_hz": 400.0, "lowpass_hz": 3000.0}}, {"region": [16.36, 21.26], "parameters": {"highpass_hz": 200.0, "lowpass_hz": 4500.0}}]}}
+{"row_number": "48", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 3.06], "parameters": {}}]}}
+{"row_number": "49", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "51", "metrics": ["SI-SDR"], "params": {"regions": [[4.35, 4.637]]}}
+{"row_number": "53", "metrics": ["CER"], "params": {}}
+{"row_number": "55", "metrics": ["WER"], "params": {}}
+{"row_number": "56", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "58", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "59", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.6}}
+{"row_number": "60", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "61", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 7.325], "parameters": {}}]}}
+{"row_number": "63", "metrics": ["CER"], "params": {}}
+{"row_number": "66", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "67", "metrics": ["CER"], "params": {}}
+{"row_number": "68", "metrics": ["CER"], "params": {}}
+{"row_number": "69", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "70", "metrics": ["RDE"], "params": {"source_text": "啊，有的血力已然贯通了整个身体，大量的气息从他的毛孔中喷出，所化出的气流，一下子吹过小半里外，那边的树木成片成片的吹飞。"}}
+{"row_number": "72", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "73", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "74", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "75", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "76", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "77", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "78", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "79", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "80", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "81", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "82", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "83", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "84", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "85", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "86", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "87", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "88", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "89", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "90", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "91", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "92", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "93", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "94", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "95", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "96", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "97", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "98", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "99", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "100", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "101", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "102", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "105", "metrics": ["CER"], "params": {}}
+{"row_number": "107", "metrics": ["WER"], "params": {}}
+{"row_number": "110", "metrics": ["WER"], "params": {}}
+{"row_number": "111", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.3}}
+{"row_number": "112", "metrics": ["SI-SDR"], "params": {"regions": [[6.654, 9.514]]}}
+{"row_number": "113", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [1.15, 3.72], "parameters": {}}]}}
+{"row_number": "114", "metrics": ["CER"], "params": {}}
+{"row_number": "116", "metrics": ["CER"], "params": {}}
+{"row_number": "117", "metrics": ["CER"], "params": {}}
+{"row_number": "118", "metrics": ["CER"], "params": {}}
+{"row_number": "119", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "121", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "122", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "123", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "124", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "125", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "126", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "127", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "128", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "129", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "130", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "131", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "132", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "133", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "134", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "135", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "136", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "137", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "138", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "139", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "140", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "141", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "142", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "143", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "144", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "145", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "146", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "147", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "148", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "149", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "150", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "151", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 7.199, "semitones": -1}}
+{"row_number": "152", "metrics": ["WER"], "params": {}}
+{"row_number": "153", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.25, 3.42], "parameters": {}}, {"region": [3.45, 6.32], "parameters": {}}]}}
+{"row_number": "154", "metrics": ["RDE"], "params": {"source_text": "患咗不治之症，退休隱居，咁先將教務交俾東方兄弟，點講得上系反教大叛徒呢"}}
+{"row_number": "155", "metrics": ["CER"], "params": {}}
+{"row_number": "156", "metrics": ["CER"], "params": {}}
+{"row_number": "157", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.06, 9.36], "parameters": {}}, {"region": [9.41, 11.05], "parameters": {"highpass_hz": 150.0}}]}}
+{"row_number": "158", "metrics": ["WER"], "params": {}}
+{"row_number": "160", "metrics": ["WER"], "params": {}}
+{"row_number": "161", "metrics": ["SI-SDR"], "params": {"regions": [[7.424, 10.354]]}}
+{"row_number": "162", "metrics": ["WER"], "params": {}}
+{"row_number": "164", "metrics": ["WER"], "params": {}}
+{"row_number": "166", "metrics": ["CER"], "params": {}}
+{"row_number": "169", "metrics": ["WER"], "params": {}}
+{"row_number": "170", "metrics": ["WER"], "params": {}}
+{"row_number": "171", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "172", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.06, 1.89], "parameters": {}}, {"region": [10.5, 11.82], "parameters": {}}]}}
+{"row_number": "173", "metrics": ["WER"], "params": {}}
+{"row_number": "174", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "175", "metrics": ["WER"], "params": {}}
+{"row_number": "180", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "183", "metrics": ["WER"], "params": {}}
+{"row_number": "184", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.0, 5.504], "parameters": {"highpass_hz": 150.0}}]}}
+{"row_number": "185", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "186", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "187", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "189", "metrics": ["CER"], "params": {}}
+{"row_number": "190", "metrics": ["WER"], "params": {}}
+{"row_number": "191", "metrics": ["WER"], "params": {}}
+{"row_number": "192", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "193", "metrics": ["RDE"], "params": {"source_text": "You know something, I think Celtic are due an absolute hiding. I understand why we didn't really go all out the cup game because."}}
+{"row_number": "196", "metrics": ["WER"], "params": {}}
+{"row_number": "199", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "200", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "202", "metrics": ["CER"], "params": {}}
+{"row_number": "203", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "205", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "209", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 14.5425], "parameters": {}}]}}
+{"row_number": "210", "metrics": ["CER"], "params": {}}
+{"row_number": "213", "metrics": ["WER"], "params": {}}
+{"row_number": "215", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "216", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.7}}
+{"row_number": "217", "metrics": ["WER"], "params": {}}
+{"row_number": "218", "metrics": ["WER"], "params": {}}
+{"row_number": "219", "metrics": ["WER"], "params": {}}
+{"row_number": "220", "metrics": ["WER"], "params": {}}
+{"row_number": "221", "metrics": ["WER"], "params": {}}
+{"row_number": "222", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.3}}
+{"row_number": "223", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 7.3749886621315195, "semitones": -4}}
+{"row_number": "224", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "225", "metrics": ["WER"], "params": {}}
+{"row_number": "226", "metrics": ["SI-SDR"], "params": {"regions": [[6.989, 7.389]]}}
+{"row_number": "227", "metrics": ["CER"], "params": {}}
+{"row_number": "228", "metrics": ["WER"], "params": {}}
+{"row_number": "229", "metrics": ["CER"], "params": {}}
+{"row_number": "231", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "232", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "233", "metrics": ["WER"], "params": {}}
+{"row_number": "234", "metrics": ["CER"], "params": {}}
+{"row_number": "235", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "236", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.2}}
+{"row_number": "237", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "238", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "239", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "240", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "241", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "242", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "243", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "244", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "245", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "246", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "247", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "248", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "249", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "250", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "251", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "252", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "253", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "254", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "255", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "256", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "257", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "258", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "259", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "260", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "261", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "262", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "263", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "264", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "265", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "266", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "268", "metrics": ["SI-SDR"], "params": {"regions": [[2.566, 5.066]]}}
+{"row_number": "269", "metrics": ["CER"], "params": {}}
+{"row_number": "271", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "272", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [6.61, 9.81], "parameters": {"highpass_hz": 200.0, "lowpass_hz": 5250.0}}, {"region": [13.05, 15.92], "parameters": {"highpass_hz": 200.0, "lowpass_hz": 4500.0}}, {"region": [16.21, 19.01], "parameters": {"highpass_hz": 400.0, "lowpass_hz": 3000.0}}]}}
+{"row_number": "273", "metrics": ["SI-SDR"], "params": {"regions": [[4.396, 5.706]]}}
+{"row_number": "274", "metrics": ["WER"], "params": {}}
+{"row_number": "275", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "276", "metrics": ["CER"], "params": {}}
+{"row_number": "277", "metrics": ["SI-SDR"], "params": {"regions": [[1.786, 4.516]]}}
+{"row_number": "278", "metrics": ["WER"], "params": {}}
+{"row_number": "279", "metrics": ["WER"], "params": {}}
+{"row_number": "281", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "282", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "283", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "284", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "285", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "286", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 5.35], "parameters": {}}]}}
+{"row_number": "290", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 10.74798185941043, "semitones": -2}}
+{"row_number": "291", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "292", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "293", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.68, 2.98], "parameters": {}}]}}
+{"row_number": "294", "metrics": ["WER"], "params": {}}
+{"row_number": "296", "metrics": ["SI-SDR"], "params": {"regions": [[2.432, 4.862]]}}
+{"row_number": "297", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 24.675], "parameters": {}}]}}
+{"row_number": "298", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "299", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "300", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "304", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.8}}
+{"row_number": "305", "metrics": ["CER"], "params": {}}
+{"row_number": "307", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "308", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 6.748], "parameters": {}}]}}
+{"row_number": "310", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.0, 20.64], "parameters": {"lowpass_hz": 6750.0}}]}}
+{"row_number": "311", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.0}}
+{"row_number": "312", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [7.2, 8.2], "parameters": {"lowpass_hz": 6250.0}}]}}
+{"row_number": "314", "metrics": ["WER"], "params": {}}
+{"row_number": "316", "metrics": ["CER"], "params": {}}
+{"row_number": "317", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "320", "metrics": ["WER"], "params": {}}
+{"row_number": "321", "metrics": ["CER"], "params": {}}
+{"row_number": "323", "metrics": ["decay_time"], "params": {"tails": [[4.16, 6.16]]}}
+{"row_number": "324", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "326", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "327", "metrics": ["WER"], "params": {}}
+{"row_number": "328", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 3.2, "semitones": 1}}
+{"row_number": "330", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.53, 15.71], "parameters": {}}]}}
+{"row_number": "332", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "333", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 28.77], "parameters": {}}]}}
+{"row_number": "334", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 3.6687708333333333], "parameters": {}}]}}
+{"row_number": "336", "metrics": ["SI-SDR"], "params": {"regions": [[2.296, 4.966]]}}
+{"row_number": "337", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "339", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "340", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [1.45, 3.14], "parameters": {}}, {"region": [7.74, 9.14], "parameters": {}}, {"region": [20.64, 22.94], "parameters": {}}]}}
+{"row_number": "342", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.3}}
+{"row_number": "344", "metrics": ["CER"], "params": {}}
+{"row_number": "346", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "349", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "350", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "352", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "353", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "354", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "355", "metrics": ["RDE"], "params": {"source_text": "Let us lay aside every weight and the sin that clings so closely and run the race. I love the, uh, the images of, um, running the race and the sin that clings so closely. Uh, when I think about metaphors for sin in the Bible, this is not one of the top ones that comes to mind."}}
+{"row_number": "356", "metrics": ["WER"], "params": {}}
+{"row_number": "357", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.83, 3.63], "parameters": {}}]}}
+{"row_number": "358", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "361", "metrics": ["WER"], "params": {}}
+{"row_number": "363", "metrics": ["WER"], "params": {}}
+{"row_number": "364", "metrics": ["WER"], "params": {}}
+{"row_number": "365", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "366", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.45, 7.81], "parameters": {}}]}}
+{"row_number": "367", "metrics": ["WER"], "params": {}}
+{"row_number": "368", "metrics": ["WER"], "params": {}}
+{"row_number": "370", "metrics": ["CER"], "params": {}}
+{"row_number": "371", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "372", "metrics": ["SI-SDR"], "params": {"regions": [[0.63, 1.887]]}}
+{"row_number": "373", "metrics": ["SI-SDR"], "params": {"regions": [[1.343, 1.803]]}}
+{"row_number": "374", "metrics": ["WER"], "params": {}}
+{"row_number": "376", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "377", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "379", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "380", "metrics": ["WER"], "params": {}}
+{"row_number": "381", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "382", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "383", "metrics": ["RAE"], "params": {"seconds": 6.496984126984127, "gain": 0.7}}
+{"row_number": "384", "metrics": ["decay_time"], "params": {"tails": [[8.010895833333333, 10.010895833333333]]}}
+{"row_number": "388", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 17.725], "parameters": {}}]}}
+{"row_number": "389", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "390", "metrics": ["CER"], "params": {}}
+{"row_number": "392", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "393", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "395", "metrics": ["WER"], "params": {}}
+{"row_number": "396", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 8.455], "parameters": {}}]}}
+{"row_number": "397", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "400", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.0, 12.377], "parameters": {}}]}}
+{"row_number": "401", "metrics": ["WER"], "params": {}}
+{"row_number": "402", "metrics": ["SI-SDR"], "params": {"regions": [[3.007, 3.913]]}}
+{"row_number": "403", "metrics": ["WER"], "params": {}}
+{"row_number": "405", "metrics": ["WER"], "params": {}}
+{"row_number": "408", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.7}}
+{"row_number": "410", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "411", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "412", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "416", "metrics": ["SI-SDR"], "params": {"regions": [[5.609, 7.359]]}}
+{"row_number": "417", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "420", "metrics": ["decay_time", "echo_delay"], "params": {"tails": [[17.07, 19.07]], "echoes": [{"region": [4.03, 5.77], "delay": 0.375}]}}
+{"row_number": "422", "metrics": ["WER"], "params": {}}
+{"row_number": "423", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "424", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 18.38], "parameters": {}}]}}
+{"row_number": "425", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [6.45, 8.92], "parameters": {"highpass_hz": 400.0, "lowpass_hz": 3000.0}}]}}
+{"row_number": "426", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "427", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "429", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "431", "metrics": ["CER"], "params": {}}
+{"row_number": "432", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "433", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 9.358004535147392, "semitones": -5}}
+{"row_number": "434", "metrics": ["CER"], "params": {}}
+{"row_number": "435", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "436", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "437", "metrics": ["SI-SDR"], "params": {"regions": [[2.805, 3.525]]}}
+{"row_number": "438", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "439", "metrics": ["WER"], "params": {}}
+{"row_number": "441", "metrics": ["CER"], "params": {}}
+{"row_number": "442", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "444", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "448", "metrics": ["decay_time"], "params": {"tails": [[10.611, 12.611]]}}
+{"row_number": "449", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 5.248, "semitones": -4}}
+{"row_number": "451", "metrics": ["CER"], "params": {}}
+{"row_number": "452", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "453", "metrics": ["WER"], "params": {}}
+{"row_number": "454", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.0, 13.2], "parameters": {}}]}}
+{"row_number": "455", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.9}}
+{"row_number": "456", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "457", "metrics": ["WER"], "params": {}}
+{"row_number": "458", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "459", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "460", "metrics": ["WER"], "params": {}}
+{"row_number": "461", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "462", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "463", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.6}}
+{"row_number": "464", "metrics": ["RAE"], "params": {"seconds": 7.120997732426304, "gain": 1.3}}
+{"row_number": "466", "metrics": ["WER"], "params": {}}
+{"row_number": "467", "metrics": ["SI-SDR"], "params": {"regions": [[3.063, 3.313]]}}
+{"row_number": "468", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "469", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "471", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.8}}
+{"row_number": "472", "metrics": ["WER"], "params": {}}
+{"row_number": "473", "metrics": ["WER"], "params": {}}
+{"row_number": "474", "metrics": ["CER"], "params": {}}
+{"row_number": "475", "metrics": ["WER"], "params": {}}
+{"row_number": "477", "metrics": ["RDE"], "params": {"source_text": "就像我们开车出门，需要用导航去设定一个目的地一样。"}}
+{"row_number": "480", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.0}}
+{"row_number": "482", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "483", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "484", "metrics": ["SI-SDR"], "params": {"regions": [[4.201, 5.021]]}}
+{"row_number": "486", "metrics": ["CER"], "params": {}}
+{"row_number": "489", "metrics": ["CER"], "params": {}}
+{"row_number": "491", "metrics": ["CER"], "params": {}}
+{"row_number": "494", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "496", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.07, 6.28], "parameters": {"lowpass_hz": 7000.0}}]}}
+{"row_number": "497", "metrics": ["decay_time"], "params": {"tails": [[17.16, 19.16]]}}
+{"row_number": "498", "metrics": ["WER"], "params": {}}
+{"row_number": "499", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "501", "metrics": ["WER"], "params": {}}
+{"row_number": "502", "metrics": ["WER"], "params": {}}
+{"row_number": "503", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "504", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "505", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.91, 7.22], "parameters": {}}, {"region": [8.42, 11.81], "parameters": {}}]}}
+{"row_number": "507", "metrics": ["CER"], "params": {}}
+{"row_number": "510", "metrics": ["RDE"], "params": {"source_text": "They had expected to go across the river in the canoes, but Stuart Robinson stopped in to invite them to join their family in the motorboat, so that there was a further delay."}}
+{"row_number": "511", "metrics": ["WER"], "params": {}}
+{"row_number": "512", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "513", "metrics": ["WER"], "params": {}}
+{"row_number": "516", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "517", "metrics": ["CER"], "params": {}}
+{"row_number": "518", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "519", "metrics": ["WER"], "params": {}}
+{"row_number": "522", "metrics": ["WER"], "params": {}}
+{"row_number": "525", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 5.13], "parameters": {}}]}}
+{"row_number": "526", "metrics": ["RAE"], "params": {"seconds": 6.08546875, "gain": 0.8}}
+{"row_number": "528", "metrics": ["WER"], "params": {}}
+{"row_number": "530", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "533", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 3.92], "parameters": {}}]}}
+{"row_number": "534", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "535", "metrics": ["WER"], "params": {}}
+{"row_number": "536", "metrics": ["WER"], "params": {}}
+{"row_number": "538", "metrics": ["WER"], "params": {}}
+{"row_number": "539", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.06, 2.34], "parameters": {}}, {"region": [11.62, 13.87], "parameters": {}}]}}
+{"row_number": "541", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "542", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "543", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "544", "metrics": ["WER"], "params": {}}
+{"row_number": "545", "metrics": ["WER"], "params": {}}
+{"row_number": "546", "metrics": ["SI-SDR"], "params": {"regions": [[0.888, 3.708]]}}
+{"row_number": "548", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.5}}
+{"row_number": "550", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.0, 20.82], "parameters": {"lowpass_hz": 6250.0}}]}}
+{"row_number": "552", "metrics": ["SI-SDR"], "params": {"regions": [[0.784, 2.334]]}}
+{"row_number": "553", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "554", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 14.865], "parameters": {}}]}}
+{"row_number": "555", "metrics": ["WER"], "params": {}}
+{"row_number": "557", "metrics": ["WER"], "params": {}}
+{"row_number": "558", "metrics": ["SI-SDR"], "params": {"regions": [[3.273, 4.103]]}}
+{"row_number": "559", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "562", "metrics": ["WER"], "params": {}}
+{"row_number": "563", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "564", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 9.939002267573697, "semitones": 1}}
+{"row_number": "566", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "567", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "568", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "569", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "571", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "572", "metrics": ["SI-SDR"], "params": {"regions": [[2.199, 4.319]]}}
+{"row_number": "573", "metrics": ["WER"], "params": {}}
+{"row_number": "575", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "579", "metrics": ["decay_time"], "params": {"tails": [[13.155, 15.155]]}}
+{"row_number": "580", "metrics": ["WER"], "params": {}}
+{"row_number": "581", "metrics": ["WER"], "params": {}}
+{"row_number": "582", "metrics": ["CER"], "params": {}}
+{"row_number": "583", "metrics": ["RDE"], "params": {"source_text": "Men, women and children made haste to the beach to meet us, the children staring as if they had never before seen a Boston man."}}
+{"row_number": "585", "metrics": ["SI-SDR"], "params": {"regions": [[7.745, 8.325]]}}
+{"row_number": "589", "metrics": ["WER"], "params": {}}
+{"row_number": "591", "metrics": ["WER"], "params": {}}
+{"row_number": "592", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.87, 14.31], "parameters": {"highpass_hz": 315.0, "lowpass_hz": 3400.0}}]}}
+{"row_number": "593", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [7.84, 10.14], "parameters": {"highpass_hz": 450.0, "lowpass_hz": 6250.0}}]}}
+{"row_number": "594", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "595", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "596", "metrics": ["WER"], "params": {}}
+{"row_number": "597", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "598", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "599", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 19.694], "parameters": {}}]}}
+{"row_number": "600", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "601", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "602", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "603", "metrics": ["WER"], "params": {}}
+{"row_number": "606", "metrics": ["WER"], "params": {}}
+{"row_number": "607", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "608", "metrics": ["echo_delay"], "params": {"echoes": [{"region": [0.75, 7.85], "delay": 0.375}]}}
+{"row_number": "610", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "611", "metrics": ["CER"], "params": {}}
+{"row_number": "613", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "615", "metrics": ["SI-SDR"], "params": {"regions": [[2.816, 3.916]]}}
+{"row_number": "618", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "619", "metrics": ["SI-SDR"], "params": {"regions": [[11.558, 12.368]]}}
+{"row_number": "620", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "621", "metrics": ["WER"], "params": {}}
+{"row_number": "622", "metrics": ["SI-SDR"], "params": {"regions": [[0.609, 1.279]]}}
+{"row_number": "623", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "625", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "626", "metrics": ["CER"], "params": {}}
+{"row_number": "627", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "628", "metrics": ["CER"], "params": {}}
+{"row_number": "629", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "630", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "631", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "632", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "633", "metrics": ["WER"], "params": {}}
+{"row_number": "634", "metrics": ["WER"], "params": {}}
+{"row_number": "635", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "637", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.0, 15.0], "parameters": {"lowpass_hz": 1700.0}}]}}
+{"row_number": "638", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.1}}
+{"row_number": "639", "metrics": ["CER"], "params": {}}
+{"row_number": "640", "metrics": ["WER"], "params": {}}
+{"row_number": "641", "metrics": ["WER"], "params": {}}
+{"row_number": "644", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "646", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "647", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.2}}
+{"row_number": "649", "metrics": ["WER"], "params": {}}
+{"row_number": "651", "metrics": ["RDE"], "params": {"source_text": "张龙派人去了，军队若有调动，立刻会回报。"}}
+{"row_number": "654", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "655", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.5}}
+{"row_number": "656", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 14.11], "parameters": {}}]}}
+{"row_number": "658", "metrics": ["CER"], "params": {}}
+{"row_number": "660", "metrics": ["decay_time"], "params": {"tails": [[8.66, 10.66]]}}
+{"row_number": "661", "metrics": ["CER"], "params": {}}
+{"row_number": "662", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "663", "metrics": ["RAE"], "params": {"seconds": 4.096, "gain": 1.3}}
+{"row_number": "664", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "665", "metrics": ["WER"], "params": {}}
+{"row_number": "667", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.5}}
+{"row_number": "668", "metrics": ["RAE"], "params": {"seconds": 15.996009070294784, "gain": 1.3}}
+{"row_number": "669", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [2.98, 6.51], "parameters": {}}, {"region": [7.44, 10.24], "parameters": {}}]}}
+{"row_number": "670", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "671", "metrics": ["CER"], "params": {}}
+{"row_number": "672", "metrics": ["WER"], "params": {}}
+{"row_number": "674", "metrics": ["CER"], "params": {}}
+{"row_number": "676", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 10.147], "parameters": {}}]}}
+{"row_number": "677", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "678", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "680", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.4}}
+{"row_number": "683", "metrics": ["WER"], "params": {}}
+{"row_number": "684", "metrics": ["CER"], "params": {}}
+{"row_number": "686", "metrics": ["WER"], "params": {}}
+{"row_number": "687", "metrics": ["WER"], "params": {}}
+{"row_number": "688", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "689", "metrics": ["RAE"], "params": {"seconds": 5.198004535147392, "gain": 0.6}}
+{"row_number": "690", "metrics": ["WER"], "params": {}}
+{"row_number": "691", "metrics": ["RDE"], "params": {"source_text": "他老婆是一个护士，我们到医院调查过了，医院所有人都说，他那天晚上值夜班，不可能有作案的时间和机会。"}}
+{"row_number": "692", "metrics": ["CER"], "params": {}}
+{"row_number": "693", "metrics": ["WER"], "params": {}}
+{"row_number": "695", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "698", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "701", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "702", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "703", "metrics": ["WER"], "params": {}}
+{"row_number": "704", "metrics": ["CER"], "params": {}}
+{"row_number": "705", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 4.992], "parameters": {}}]}}
+{"row_number": "707", "metrics": ["WER"], "params": {}}
+{"row_number": "709", "metrics": ["CER"], "params": {}}
+{"row_number": "712", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 9.67, "semitones": -4}}
+{"row_number": "713", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 3.584], "parameters": {}}]}}
+{"row_number": "715", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "716", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "717", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "718", "metrics": ["WER"], "params": {}}
+{"row_number": "720", "metrics": ["WER"], "params": {}}
+{"row_number": "723", "metrics": ["CER"], "params": {}}
+{"row_number": "724", "metrics": ["CER"], "params": {}}
+{"row_number": "725", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "726", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "727", "metrics": ["WER"], "params": {}}
+{"row_number": "728", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "729", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "730", "metrics": ["WER"], "params": {}}
+{"row_number": "731", "metrics": ["CER"], "params": {}}
+{"row_number": "732", "metrics": ["RAE"], "params": {"seconds": 16.256, "gain": 1.4}}
+{"row_number": "733", "metrics": ["CER"], "params": {}}
+{"row_number": "734", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "735", "metrics": ["WER"], "params": {}}
+{"row_number": "737", "metrics": ["SI-SDR"], "params": {"regions": [[13.458, 13.788]]}}
+{"row_number": "738", "metrics": ["CER"], "params": {}}
+{"row_number": "739", "metrics": ["WER"], "params": {}}
+{"row_number": "740", "metrics": ["CER"], "params": {}}
+{"row_number": "741", "metrics": ["WER"], "params": {}}
+{"row_number": "742", "metrics": ["CER"], "params": {}}
+{"row_number": "744", "metrics": ["WER"], "params": {}}
+{"row_number": "745", "metrics": ["WER"], "params": {}}
+{"row_number": "746", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.0}}
+{"row_number": "749", "metrics": ["WER"], "params": {}}
+{"row_number": "751", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "753", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "755", "metrics": ["SI-SDR"], "params": {"regions": [[4.58, 5.5]]}}
+{"row_number": "756", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "757", "metrics": ["WER"], "params": {}}
+{"row_number": "758", "metrics": ["WER"], "params": {}}
+{"row_number": "759", "metrics": ["CER"], "params": {}}
+{"row_number": "761", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "762", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.13, 7.88], "parameters": {}}, {"region": [8.01, 9.51], "parameters": {}}]}}
+{"row_number": "764", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "765", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "766", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "767", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "769", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 28.455], "parameters": {}}]}}
+{"row_number": "774", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 12.06], "parameters": {}}]}}
+{"row_number": "775", "metrics": ["SI-SDR"], "params": {"regions": [[8.228, 10.038]]}}
+{"row_number": "776", "metrics": ["WER"], "params": {}}
+{"row_number": "777", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "778", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "781", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "782", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "783", "metrics": ["WER"], "params": {}}
+{"row_number": "784", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.0, 26.51], "parameters": {"highpass_hz": 450.0, "lowpass_hz": 2700.0}}]}}
+{"row_number": "786", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "787", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "790", "metrics": ["WER"], "params": {}}
+{"row_number": "792", "metrics": ["WER"], "params": {}}
+{"row_number": "793", "metrics": ["decay_time"], "params": {"tails": [[16.1, 18.1]]}}
+{"row_number": "794", "metrics": ["SI-SDR"], "params": {"regions": [[5.335, 6.055]]}}
+{"row_number": "796", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 23.835], "parameters": {}}]}}
+{"row_number": "799", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 11.069020833333333], "parameters": {}}]}}
+{"row_number": "800", "metrics": ["WER"], "params": {}}
+{"row_number": "801", "metrics": ["SI-SDR"], "params": {"regions": [[3.079, 5.079]]}}
+{"row_number": "802", "metrics": ["WER"], "params": {}}
+{"row_number": "804", "metrics": ["WER"], "params": {}}
+{"row_number": "805", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "808", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "811", "metrics": ["SI-SDR"], "params": {"regions": [[3.202, 5.042]]}}
+{"row_number": "812", "metrics": ["WER"], "params": {}}
+{"row_number": "813", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "816", "metrics": ["CER"], "params": {}}
+{"row_number": "818", "metrics": ["CER"], "params": {}}
+{"row_number": "819", "metrics": ["WER"], "params": {}}
+{"row_number": "823", "metrics": ["WER"], "params": {}}
+{"row_number": "824", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "826", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "827", "metrics": ["SI-SDR"], "params": {"regions": [[2.491, 4.531]]}}
+{"row_number": "828", "metrics": ["CER"], "params": {}}
+{"row_number": "831", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "832", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "833", "metrics": ["SI-SDR"], "params": {"regions": [[2.379, 4.169]]}}
+{"row_number": "834", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.0, 12.124], "parameters": {"highpass_hz": 200.0, "lowpass_hz": 5250.0}}]}}
+{"row_number": "835", "metrics": ["WER"], "params": {}}
+{"row_number": "836", "metrics": ["CER"], "params": {}}
+{"row_number": "837", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "838", "metrics": ["WER"], "params": {}}
+{"row_number": "839", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "840", "metrics": ["SI-SDR"], "params": {"regions": [[1.215, 3.675]]}}
+{"row_number": "841", "metrics": ["RAE"], "params": {"seconds": 11.264, "gain": 1.8}}
+{"row_number": "844", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.0, 9.815], "parameters": {}}]}}
+{"row_number": "845", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.9}}
+{"row_number": "846", "metrics": ["CER"], "params": {}}
+{"row_number": "848", "metrics": ["WER"], "params": {}}
+{"row_number": "850", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "851", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "856", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "858", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "860", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "862", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "864", "metrics": ["CER"], "params": {}}
+{"row_number": "865", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.12, 2.58], "parameters": {}}]}}
+{"row_number": "867", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "869", "metrics": ["CER"], "params": {}}
+{"row_number": "872", "metrics": ["WER"], "params": {}}
+{"row_number": "873", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 16.28], "parameters": {}}]}}
+{"row_number": "874", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "876", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "878", "metrics": ["WER"], "params": {}}
+{"row_number": "880", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "883", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "886", "metrics": ["WER"], "params": {}}
+{"row_number": "888", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.0, 9.105], "parameters": {"highpass_hz": 200.0, "lowpass_hz": 4500.0}}]}}
+{"row_number": "889", "metrics": ["CER"], "params": {}}
+{"row_number": "892", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "893", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "897", "metrics": ["CER"], "params": {}}
+{"row_number": "899", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "900", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 27.763333333333332], "parameters": {}}]}}
+{"row_number": "901", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "902", "metrics": ["WER"], "params": {}}
+{"row_number": "906", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "907", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.0, 5.888], "parameters": {"lowpass_hz": 7500.0}}]}}
+{"row_number": "908", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "909", "metrics": ["WER"], "params": {}}
+{"row_number": "910", "metrics": ["WER"], "params": {}}
+{"row_number": "911", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 13.76], "parameters": {}}]}}
+{"row_number": "912", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "913", "metrics": ["decay_time"], "params": {"tails": [[10.86, 12.86]]}}
+{"row_number": "914", "metrics": ["WER"], "params": {}}
+{"row_number": "915", "metrics": ["WER"], "params": {}}
+{"row_number": "917", "metrics": ["CER"], "params": {}}
+{"row_number": "918", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [1.45, 4.82], "parameters": {}}, {"region": [6.02, 7.93], "parameters": {}}]}}
+{"row_number": "919", "metrics": ["SI-SDR"], "params": {"regions": [[2.655, 4.305]]}}
+{"row_number": "921", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.12, 7.29], "parameters": {}}]}}
+{"row_number": "922", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.45, 4.99], "parameters": {}}]}}
+{"row_number": "924", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [1.34, 2.82], "parameters": {"highpass_hz": 150.0}}, {"region": [3.28, 5.68], "parameters": {"highpass_hz": 150.0}}, {"region": [8.27, 10.34], "parameters": {"highpass_hz": 150.0}}, {"region": [14.74, 15.74], "parameters": {"highpass_hz": 150.0}}, {"region": [17.32, 19.32], "parameters": {"highpass_hz": 150.0}}]}}
+{"row_number": "925", "metrics": ["SI-SDR"], "params": {"regions": [[1.163, 2.023]]}}
+{"row_number": "926", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "932", "metrics": ["SI-SDR"], "params": {"regions": [[4.982, 5.632]]}}
+{"row_number": "933", "metrics": ["RAE"], "params": {"seconds": 15.643015873015873, "gain": 0.3}}
+{"row_number": "935", "metrics": ["WER"], "params": {}}
+{"row_number": "936", "metrics": ["WER"], "params": {}}
+{"row_number": "937", "metrics": ["WER"], "params": {}}
+{"row_number": "938", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.07, 10.65], "parameters": {"highpass_hz": 300.0, "lowpass_hz": 3750.0}}]}}
+{"row_number": "939", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "940", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "943", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "944", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 5.504, "semitones": -3}}
+{"row_number": "945", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "946", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "948", "metrics": ["WER"], "params": {}}
+{"row_number": "949", "metrics": ["SI-SDR"], "params": {"regions": [[1.133, 2.453]]}}
+{"row_number": "950", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "951", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "952", "metrics": ["WER"], "params": {}}
+{"row_number": "953", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "954", "metrics": ["CER"], "params": {}}
+{"row_number": "955", "metrics": ["WER"], "params": {}}
+{"row_number": "956", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "958", "metrics": ["SI-SDR"], "params": {"regions": [[7.56, 8.685]]}}
+{"row_number": "960", "metrics": ["CER"], "params": {}}
+{"row_number": "963", "metrics": ["WER"], "params": {}}
+{"row_number": "964", "metrics": ["WER"], "params": {}}
+{"row_number": "965", "metrics": ["SI-SDR"], "params": {"regions": [[8.949, 9.199]]}}
+{"row_number": "968", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "970", "metrics": ["WER"], "params": {}}
+{"row_number": "972", "metrics": ["SI-SDR"], "params": {"regions": [[1.172, 3.972]]}}
+{"row_number": "976", "metrics": ["CER"], "params": {}}
+{"row_number": "979", "metrics": ["SI-SDR"], "params": {"regions": [[3.072, 5.712]]}}
+{"row_number": "980", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.8}}
+{"row_number": "982", "metrics": ["SI-SDR"], "params": {"regions": [[6.292, 7.862]]}}
+{"row_number": "983", "metrics": ["CER"], "params": {}}
+{"row_number": "984", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.0, 16.35], "parameters": {}}]}}
+{"row_number": "985", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "988", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "990", "metrics": ["CER"], "params": {}}
+{"row_number": "993", "metrics": ["RAE"], "params": {"seconds": 7.964988662131519, "gain": 0.8}}
+{"row_number": "994", "metrics": ["WER"], "params": {}}
+{"row_number": "995", "metrics": ["WER"], "params": {}}
+{"row_number": "996", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "998", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1000", "metrics": ["WER"], "params": {}}
+{"row_number": "1002", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1004", "metrics": ["WER"], "params": {}}
+{"row_number": "1005", "metrics": ["WER"], "params": {}}
+{"row_number": "1008", "metrics": ["RDE"], "params": {"source_text": "此时正或躺或坐着多名已经腐烂的死尸，那难闻的臭气就是从他们的身体上散发而出的。手电筒的灯光有些昏暗起来，想来是快要没电了，如此便更加显得气氛诡异的怕人，尤其是在这窄小封闭的空间内。"}}
+{"row_number": "1009", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1010", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1011", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 19.29], "parameters": {}}]}}
+{"row_number": "1013", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1015", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1017", "metrics": ["WER"], "params": {}}
+{"row_number": "1019", "metrics": ["WER"], "params": {}}
+{"row_number": "1021", "metrics": ["WER"], "params": {}}
+{"row_number": "1022", "metrics": ["WER"], "params": {}}
+{"row_number": "1023", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1026", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1029", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1030", "metrics": ["WER"], "params": {}}
+{"row_number": "1032", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.45, 15.12], "parameters": {}}]}}
+{"row_number": "1033", "metrics": ["CER"], "params": {}}
+{"row_number": "1034", "metrics": ["CER"], "params": {}}
+{"row_number": "1035", "metrics": ["CER"], "params": {}}
+{"row_number": "1036", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1037", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1039", "metrics": ["WER"], "params": {}}
+{"row_number": "1040", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 11.755], "parameters": {}}]}}
+{"row_number": "1043", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1044", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.0, 8.268], "parameters": {}}]}}
+{"row_number": "1046", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1049", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1050", "metrics": ["WER"], "params": {}}
+{"row_number": "1053", "metrics": ["WER"], "params": {}}
+{"row_number": "1054", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1055", "metrics": ["WER"], "params": {}}
+{"row_number": "1056", "metrics": ["WER"], "params": {}}
+{"row_number": "1059", "metrics": ["WER"], "params": {}}
+{"row_number": "1060", "metrics": ["WER"], "params": {}}
+{"row_number": "1063", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.0, 6.245], "parameters": {}}]}}
+{"row_number": "1064", "metrics": ["WER"], "params": {}}
+{"row_number": "1065", "metrics": ["CER"], "params": {}}
+{"row_number": "1066", "metrics": ["WER"], "params": {}}
+{"row_number": "1067", "metrics": ["RDE"], "params": {"source_text": "这个世界也就改变了。"}}
+{"row_number": "1068", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 7.806009070294785, "semitones": -1}}
+{"row_number": "1070", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1075", "metrics": ["SI-SDR"], "params": {"regions": [[6.274, 7.234]]}}
+{"row_number": "1076", "metrics": ["WER"], "params": {}}
+{"row_number": "1078", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 5.71], "parameters": {}}]}}
+{"row_number": "1080", "metrics": ["WER"], "params": {}}
+{"row_number": "1083", "metrics": ["CER"], "params": {}}
+{"row_number": "1086", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.0, 26.314979166666667], "parameters": {}}]}}
+{"row_number": "1087", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.7}}
+{"row_number": "1088", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1089", "metrics": ["SI-SDR"], "params": {"regions": [[6.147, 7.087]]}}
+{"row_number": "1090", "metrics": ["WER"], "params": {}}
+{"row_number": "1092", "metrics": ["WER"], "params": {}}
+{"row_number": "1094", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1095", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [4.18, 11.46], "parameters": {}}]}}
+{"row_number": "1096", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 5.248, "semitones": 4}}
+{"row_number": "1098", "metrics": ["WER"], "params": {}}
+{"row_number": "1099", "metrics": ["WER"], "params": {}}
+{"row_number": "1101", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1102", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1103", "metrics": ["WER"], "params": {}}
+{"row_number": "1105", "metrics": ["SI-SDR"], "params": {"regions": [[1.153, 2.653]]}}
+{"row_number": "1107", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1108", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1109", "metrics": ["CER"], "params": {}}
+{"row_number": "1110", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1111", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1112", "metrics": ["WER"], "params": {}}
+{"row_number": "1115", "metrics": ["RAE"], "params": {"seconds": 4.316009070294784, "gain": 0.4}}
+{"row_number": "1116", "metrics": ["WER"], "params": {}}
+{"row_number": "1117", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.33, 7.89], "parameters": {}}]}}
+{"row_number": "1118", "metrics": ["WER"], "params": {}}
+{"row_number": "1119", "metrics": ["RDE"], "params": {"source_text": "Man, like, they really didn't handle that well, and they have done nothing to change what's going on, and it keeps happening over and over."}}
+{"row_number": "1120", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [1.05, 2.89], "parameters": {}}, {"region": [4.41, 5.62], "parameters": {}}]}}
+{"row_number": "1121", "metrics": ["CER"], "params": {}}
+{"row_number": "1122", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1123", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1124", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.8}}
+{"row_number": "1125", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.0, 18.845], "parameters": {"highpass_hz": 250.0}}]}}
+{"row_number": "1126", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "1127", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 23.79], "parameters": {}}]}}
+{"row_number": "1129", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1130", "metrics": ["WER"], "params": {}}
+{"row_number": "1132", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 4.352, "semitones": -4}}
+{"row_number": "1133", "metrics": ["SI-SDR"], "params": {"regions": [[0.9, 1.11]]}}
+{"row_number": "1134", "metrics": ["CER"], "params": {}}
+{"row_number": "1135", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "1137", "metrics": ["WER"], "params": {}}
+{"row_number": "1138", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 7.69], "parameters": {}}]}}
+{"row_number": "1139", "metrics": ["WER"], "params": {}}
+{"row_number": "1140", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.0, 4.92], "parameters": {}}]}}
+{"row_number": "1143", "metrics": ["RDE"], "params": {"source_text": "That's a lot of mayo."}}
+{"row_number": "1144", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 9.473, "semitones": -4}}
+{"row_number": "1145", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1149", "metrics": ["CER"], "params": {}}
+{"row_number": "1152", "metrics": ["WER"], "params": {}}
+{"row_number": "1153", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 12.632], "parameters": {}}]}}
+{"row_number": "1155", "metrics": ["WER"], "params": {}}
+{"row_number": "1160", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 7.59], "parameters": {}}]}}
+{"row_number": "1161", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1162", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [1.78, 5.62], "parameters": {"lowpass_hz": 7000.0}}]}}
+{"row_number": "1163", "metrics": ["CER"], "params": {}}
+{"row_number": "1165", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "1167", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1168", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1170", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1171", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1172", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 19.14], "parameters": {}}]}}
+{"row_number": "1173", "metrics": ["decay_time"], "params": {"tails": [[6.24, 8.24]]}}
+{"row_number": "1174", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1175", "metrics": ["CER"], "params": {}}
+{"row_number": "1176", "metrics": ["CER"], "params": {}}
+{"row_number": "1177", "metrics": ["WER"], "params": {}}
+{"row_number": "1180", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 15.022, "semitones": 2}}
+{"row_number": "1181", "metrics": ["decay_time"], "params": {"tails": [[6.842104166666667, 8.842104166666667]]}}
+{"row_number": "1182", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1188", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1190", "metrics": ["WER"], "params": {}}
+{"row_number": "1191", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.31, 4.51], "parameters": {"lowpass_hz": 5000.0}}]}}
+{"row_number": "1193", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1195", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1196", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1197", "metrics": ["RAE"], "params": {"seconds": 4.736, "gain": 1.8}}
+{"row_number": "1198", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [1.04, 4.13], "parameters": {"highpass_hz": 300.0, "lowpass_hz": 3750.0}}, {"region": [5.42, 9.74], "parameters": {"highpass_hz": 300.0, "lowpass_hz": 3750.0}}]}}
+{"row_number": "1199", "metrics": ["WER"], "params": {}}
+{"row_number": "1201", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1202", "metrics": ["CER"], "params": {}}
+{"row_number": "1203", "metrics": ["decay_time"], "params": {"tails": [[4.35, 6.35], [13.51, 15.51], [29.98, 31.98]]}}
+{"row_number": "1205", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1206", "metrics": ["WER"], "params": {}}
+{"row_number": "1207", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1208", "metrics": ["CER"], "params": {}}
+{"row_number": "1210", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1211", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 4.2445], "parameters": {}}]}}
+{"row_number": "1213", "metrics": ["CER"], "params": {}}
+{"row_number": "1214", "metrics": ["CER"], "params": {}}
+{"row_number": "1215", "metrics": ["decay_time"], "params": {"tails": [[12.36, 14.36]]}}
+{"row_number": "1216", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1217", "metrics": ["SI-SDR"], "params": {"regions": [[1.469, 2.569]]}}
+{"row_number": "1218", "metrics": ["WER"], "params": {}}
+{"row_number": "1221", "metrics": ["WER"], "params": {}}
+{"row_number": "1224", "metrics": ["CER"], "params": {}}
+{"row_number": "1225", "metrics": ["CER"], "params": {}}
+{"row_number": "1226", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1227", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1228", "metrics": ["CER"], "params": {}}
+{"row_number": "1229", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1231", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1232", "metrics": ["WER"], "params": {}}
+{"row_number": "1233", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.0, 6.82], "parameters": {"highpass_hz": 150.0}}]}}
+{"row_number": "1234", "metrics": ["WER"], "params": {}}
+{"row_number": "1237", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1238", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1240", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1243", "metrics": ["WER"], "params": {}}
+{"row_number": "1245", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 28.725], "parameters": {}}]}}
+{"row_number": "1246", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1247", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.0, 4.864], "parameters": {}}]}}
+{"row_number": "1249", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "1251", "metrics": ["WER"], "params": {}}
+{"row_number": "1252", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1253", "metrics": ["CER"], "params": {}}
+{"row_number": "1255", "metrics": ["CER"], "params": {}}
+{"row_number": "1256", "metrics": ["SI-SDR"], "params": {"regions": [[0.934, 3.534]]}}
+{"row_number": "1259", "metrics": ["CER"], "params": {}}
+{"row_number": "1261", "metrics": ["WER"], "params": {}}
+{"row_number": "1262", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [11.11, 15.01], "parameters": {"highpass_hz": 315.0, "lowpass_hz": 3400.0}}]}}
+{"row_number": "1263", "metrics": ["WER"], "params": {}}
+{"row_number": "1264", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1268", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1269", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1271", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1272", "metrics": ["WER"], "params": {}}
+{"row_number": "1274", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1275", "metrics": ["WER"], "params": {}}
+{"row_number": "1277", "metrics": ["CER"], "params": {}}
+{"row_number": "1278", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1279", "metrics": ["WER"], "params": {}}
+{"row_number": "1280", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.0, 24.91], "parameters": {}}]}}
+{"row_number": "1281", "metrics": ["WER"], "params": {}}
+{"row_number": "1283", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1290", "metrics": ["WER"], "params": {}}
+{"row_number": "1292", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1293", "metrics": ["CER"], "params": {}}
+{"row_number": "1294", "metrics": ["RAE"], "params": {"seconds": 14.72, "gain": 2.0}}
+{"row_number": "1295", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1297", "metrics": ["WER"], "params": {}}
+{"row_number": "1299", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.33, 18.25], "parameters": {}}]}}
+{"row_number": "1300", "metrics": ["CER"], "params": {}}
+{"row_number": "1301", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1302", "metrics": ["WER"], "params": {}}
+{"row_number": "1303", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1304", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1305", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1306", "metrics": ["WER"], "params": {}}
+{"row_number": "1307", "metrics": ["WER"], "params": {}}
+{"row_number": "1308", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1309", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1310", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 5.805], "parameters": {}}]}}
+{"row_number": "1313", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "1314", "metrics": ["WER"], "params": {}}
+{"row_number": "1316", "metrics": ["CER"], "params": {}}
+{"row_number": "1319", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "1321", "metrics": ["CER"], "params": {}}
+{"row_number": "1322", "metrics": ["WER"], "params": {}}
+{"row_number": "1323", "metrics": ["CER"], "params": {}}
+{"row_number": "1324", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 19.066], "parameters": {}}]}}
+{"row_number": "1325", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.48, 7.76], "parameters": {"highpass_hz": 275.0, "lowpass_hz": 3000.0}}, {"region": [7.82, 13.92], "parameters": {"highpass_hz": 275.0, "lowpass_hz": 3000.0}}, {"region": [14.03, 17.06], "parameters": {"highpass_hz": 275.0, "lowpass_hz": 3000.0}}, {"region": [17.23, 19.96], "parameters": {"highpass_hz": 275.0, "lowpass_hz": 3000.0}}]}}
+{"row_number": "1328", "metrics": ["echo_delay"], "params": {"echoes": [{"region": [0.08, 3.3], "delay": 0.375}]}}
+{"row_number": "1329", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.35, 1.56], "parameters": {}}]}}
+{"row_number": "1330", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1331", "metrics": ["CER"], "params": {}}
+{"row_number": "1332", "metrics": ["CER"], "params": {}}
+{"row_number": "1336", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1337", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.6}}
+{"row_number": "1339", "metrics": ["CER"], "params": {}}
+{"row_number": "1340", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1342", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1343", "metrics": ["WER"], "params": {}}
+{"row_number": "1344", "metrics": ["CER"], "params": {}}
+{"row_number": "1345", "metrics": ["WER"], "params": {}}
+{"row_number": "1346", "metrics": ["WER"], "params": {}}
+{"row_number": "1347", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1349", "metrics": ["WER"], "params": {}}
+{"row_number": "1350", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1351", "metrics": ["WER"], "params": {}}
+{"row_number": "1352", "metrics": ["WER"], "params": {}}
+{"row_number": "1353", "metrics": ["CER"], "params": {}}
+{"row_number": "1355", "metrics": ["WER"], "params": {}}
+{"row_number": "1356", "metrics": ["WER"], "params": {}}
+{"row_number": "1358", "metrics": ["WER"], "params": {}}
+{"row_number": "1361", "metrics": ["CER"], "params": {}}
+{"row_number": "1363", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1364", "metrics": ["RAE"], "params": {"seconds": 4.736, "gain": 1.5}}
+{"row_number": "1365", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.45, 6.58], "parameters": {}}, {"region": [7.05, 12.38], "parameters": {}}]}}
+{"row_number": "1368", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 11.509020833333333], "parameters": {}}]}}
+{"row_number": "1369", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 3.532], "parameters": {}}]}}
+{"row_number": "1370", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 7.239002267573696, "semitones": 1}}
+{"row_number": "1371", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.0, 18.833], "parameters": {"lowpass_hz": 7000.0}}]}}
+{"row_number": "1373", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 29.47], "parameters": {}}]}}
+{"row_number": "1374", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1375", "metrics": ["SI-SDR"], "params": {"regions": [[3.838, 5.928]]}}
+{"row_number": "1376", "metrics": ["WER"], "params": {}}
+{"row_number": "1379", "metrics": ["WER"], "params": {}}
+{"row_number": "1383", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1386", "metrics": ["WER"], "params": {}}
+{"row_number": "1387", "metrics": ["WER"], "params": {}}
+{"row_number": "1388", "metrics": ["WER"], "params": {}}
+{"row_number": "1389", "metrics": ["CER"], "params": {}}
+{"row_number": "1390", "metrics": ["WER"], "params": {}}
+{"row_number": "1391", "metrics": ["CER"], "params": {}}
+{"row_number": "1392", "metrics": ["WER"], "params": {}}
+{"row_number": "1393", "metrics": ["WER"], "params": {}}
+{"row_number": "1395", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.0, 9.54], "parameters": {"highpass_hz": 200.0, "lowpass_hz": 5250.0}}]}}
+{"row_number": "1397", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [0.0, 29.23], "parameters": {"lowpass_hz": 1250.0}}]}}
+{"row_number": "1398", "metrics": ["RDE"], "params": {"source_text": "他曾经也倍感委屈。"}}
+{"row_number": "1399", "metrics": ["WER"], "params": {}}
+{"row_number": "1400", "metrics": ["WER"], "params": {}}
+{"row_number": "1401", "metrics": ["CER"], "params": {}}
+{"row_number": "1403", "metrics": ["CER"], "params": {}}
+{"row_number": "1404", "metrics": ["WER"], "params": {}}
+{"row_number": "1405", "metrics": ["WER"], "params": {}}
+{"row_number": "1409", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 18.31], "parameters": {}}]}}
+{"row_number": "1410", "metrics": ["WER"], "params": {}}
+{"row_number": "1412", "metrics": ["CER"], "params": {}}
+{"row_number": "1413", "metrics": ["WER"], "params": {}}
+{"row_number": "1414", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1417", "metrics": ["SI-SDR"], "params": {"regions": [[6.793, 9.683]]}}
+{"row_number": "1419", "metrics": ["WER"], "params": {}}
+{"row_number": "1422", "metrics": ["WER"], "params": {}}
+{"row_number": "1426", "metrics": ["WER"], "params": {}}
+{"row_number": "1427", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.0, 15.76], "parameters": {}}]}}
+{"row_number": "1428", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1429", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1430", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1433", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1435", "metrics": ["SI-SDR"], "params": {"regions": [[8.816, 9.636]]}}
+{"row_number": "1437", "metrics": ["CER"], "params": {}}
+{"row_number": "1438", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1439", "metrics": ["SI-SDR"], "params": {"regions": [[1.836, 2.306]]}}
+{"row_number": "1440", "metrics": ["WER"], "params": {}}
+{"row_number": "1441", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [0.0, 21.865], "parameters": {}}]}}
+{"row_number": "1442", "metrics": ["WER"], "params": {}}
+{"row_number": "1443", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1448", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1452", "metrics": ["WER"], "params": {}}
+{"row_number": "1453", "metrics": ["WER"], "params": {}}
+{"row_number": "1454", "metrics": ["RDE"], "params": {"source_text": "Absolutely. Yeah, it's a lot of fun and I'm glad you're doing it. We, we definitely want to keep working on attractive women. I can tell you, it is very doable because we have no problems attracting women here at Bar Oaks. But there needs to be, and a lot of clubs and places I've visited, an attitude change and a better understanding."}}
+{"row_number": "1455", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1456", "metrics": ["WER"], "params": {}}
+{"row_number": "1457", "metrics": ["RDE"], "params": {"source_text": "好吧 好，下一个问题是得到用户八千里路云和月问到，呃，想问我老老师讲笑话是否有性别偏好，个人感觉好像女生讲笑话的要求更高，更容易搞砸。 呃，我觉得你这个问题非常好，问的很有意思，首先呢。"}}
+{"row_number": "1458", "metrics": ["CER"], "params": {}}
+{"row_number": "1459", "metrics": ["WER"], "params": {}}
+{"row_number": "1460", "metrics": ["WER"], "params": {}}
+{"row_number": "1462", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1463", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.05, 2.36], "parameters": {"lowpass_hz": 5000.0}}, {"region": [8.25, 10.05], "parameters": {"lowpass_hz": 5000.0}}, {"region": [2.73, 8.18], "parameters": {"lowpass_hz": 7000.0}}, {"region": [12.22, 18.58], "parameters": {}}]}}
+{"row_number": "1466", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1467", "metrics": ["CER"], "params": {}}
+{"row_number": "1468", "metrics": ["SI-SDR"], "params": {"regions": [[2.823, 3.703]]}}
+{"row_number": "1469", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1470", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 9.35], "parameters": {}}]}}
+{"row_number": "1472", "metrics": ["WER"], "params": {}}
+{"row_number": "1473", "metrics": ["WER"], "params": {}}
+{"row_number": "1474", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1475", "metrics": ["WER"], "params": {}}
+{"row_number": "1476", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1477", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [10.26, 12.03], "parameters": {"highpass_hz": 400.0, "lowpass_hz": 3000.0}}, {"region": [12.43, 13.73], "parameters": {"lowpass_hz": 7500.0}}, {"region": [14.76, 16.33], "parameters": {"highpass_hz": 300.0, "lowpass_hz": 3750.0}}]}}
+{"row_number": "1478", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1479", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1480", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.0, 11.0], "parameters": {}}]}}
+{"row_number": "1481", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1483", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1484", "metrics": ["WER"], "params": {}}
+{"row_number": "1485", "metrics": ["WER"], "params": {}}
+{"row_number": "1486", "metrics": ["CER"], "params": {}}
+{"row_number": "1487", "metrics": ["CER"], "params": {}}
+{"row_number": "1488", "metrics": ["RAE"], "params": {"seconds": 12.44396875, "gain": 1.7}}
+{"row_number": "1490", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 7.48], "parameters": {}}]}}
+{"row_number": "1491", "metrics": ["WER"], "params": {}}
+{"row_number": "1492", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1494", "metrics": ["CER"], "params": {}}
+{"row_number": "1495", "metrics": ["CER"], "params": {}}
+{"row_number": "1497", "metrics": ["SI-SDR"], "params": {"regions": [[0.917, 1.367]]}}
+{"row_number": "1500", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.0, 3.0418333333333334], "parameters": {}}]}}
+{"row_number": "1501", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1502", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1503", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1504", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1505", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1508", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1511", "metrics": ["WER"], "params": {}}
+{"row_number": "1512", "metrics": ["CER"], "params": {}}
+{"row_number": "1513", "metrics": ["CER"], "params": {}}
+{"row_number": "1514", "metrics": ["WER"], "params": {}}
+{"row_number": "1515", "metrics": ["WER"], "params": {}}
+{"row_number": "1516", "metrics": ["SI-SDR"], "params": {"regions": [[1.23, 2.118]]}}
+{"row_number": "1517", "metrics": ["WER"], "params": {}}
+{"row_number": "1518", "metrics": ["CER"], "params": {}}
+{"row_number": "1521", "metrics": ["SI-SDR"], "params": {"regions": [[2.912, 4.642]]}}
+{"row_number": "1522", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1523", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1524", "metrics": ["SI-SDR"], "params": {"regions": [[6.072, 6.577]]}}
+{"row_number": "1525", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1527", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1529", "metrics": ["CER"], "params": {}}
+{"row_number": "1532", "metrics": ["CER"], "params": {}}
+{"row_number": "1533", "metrics": ["RDE"], "params": {"source_text": "你不用那么照顾我生意，再让吴盼怀疑了可不好。"}}
+{"row_number": "1534", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1536", "metrics": ["CER"], "params": {}}
+{"row_number": "1537", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1540", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "1543", "metrics": ["WER"], "params": {}}
+{"row_number": "1545", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1546", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1547", "metrics": ["CER"], "params": {}}
+{"row_number": "1548", "metrics": ["mid_band_ratio"], "params": {}}
+{"row_number": "1549", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 4.72], "parameters": {}}]}}
+{"row_number": "1550", "metrics": ["decay_time"], "params": {"tails": [[5.55, 7.55]]}}
+{"row_number": "1551", "metrics": ["RAE"], "params": {"pieces": [{"region": [0.98, 3.72], "parameters": {}}]}}
+{"row_number": "1552", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "1554", "metrics": ["RDE", "beat_period"], "params": {}}
+{"row_number": "1556", "metrics": ["CER"], "params": {}}
+{"row_number": "1557", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1558", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 3.08], "parameters": {}}]}}
+{"row_number": "1559", "metrics": ["CER"], "params": {}}
+{"row_number": "1560", "metrics": ["WER"], "params": {}}
+{"row_number": "1561", "metrics": ["CER"], "params": {}}
+{"row_number": "1562", "metrics": ["SI-SDR"], "params": {"regions": [[5.494, 6.614]]}}
+{"row_number": "1567", "metrics": ["WER"], "params": {}}
+{"row_number": "1568", "metrics": ["WER"], "params": {}}
+{"row_number": "1569", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1570", "metrics": ["spectral_centroid"], "params": {}}
+{"row_number": "1572", "metrics": ["CER"], "params": {}}
+{"row_number": "1573", "metrics": ["WER"], "params": {}}
+{"row_number": "1574", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 0.7}}
+{"row_number": "1575", "metrics": ["WER"], "params": {}}
+{"row_number": "1577", "metrics": ["CER"], "params": {}}
+{"row_number": "1579", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.06, 3.88], "parameters": {}}]}}
+{"row_number": "1582", "metrics": ["passband_ratio"], "params": {"pieces": [{"region": [2.45, 6.55], "parameters": {"lowpass_hz": 7500.0}}]}}
+{"row_number": "1583", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1584", "metrics": ["CER"], "params": {}}
+{"row_number": "1585", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1587", "metrics": ["SI-SDR"], "params": {"regions": [[2.066, 4.656]]}}
+{"row_number": "1590", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1592", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1593", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 5.775], "parameters": {}}]}}
+{"row_number": "1594", "metrics": ["band_energy_curve"], "params": {"pieces": [{"region": [1.79, 2.95], "parameters": {}}]}}
+{"row_number": "1596", "metrics": ["SI-SDR"], "params": {"regions": [[5.718, 6.798]]}}
+{"row_number": "1597", "metrics": ["WER"], "params": {}}
+{"row_number": "1600", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.5}}
+{"row_number": "1602", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.2}}
+{"row_number": "1603", "metrics": ["WER"], "params": {}}
+{"row_number": "1605", "metrics": ["CER"], "params": {}}
+{"row_number": "1606", "metrics": ["low_mid_energy"], "params": {}}
+{"row_number": "1607", "metrics": ["WER"], "params": {}}
+{"row_number": "1608", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.2}}
+{"row_number": "1609", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1610", "metrics": ["log_spectral_distance"], "params": {"pieces": [{"region": [0.89, 2.79], "parameters": {"lowpass_hz": 5000.0}}]}}
+{"row_number": "1613", "metrics": ["frame_pitch"], "params": {"pitch_ratio": 1.4}}
+{"row_number": "1615", "metrics": ["WER"], "params": {}}
+{"row_number": "1617", "metrics": ["crest_factor"], "params": {"pieces": [{"region": [0.0, 4.365], "parameters": {}}]}}
+{"row_number": "1618", "metrics": ["WER"], "params": {}}
+{"row_number": "1619", "metrics": ["WER"], "params": {}}
+{"row_number": "1620", "metrics": ["WER"], "params": {}}
+{"row_number": "1623", "metrics": ["WER"], "params": {}}
+{"row_number": "1624", "metrics": ["WER"], "params": {}}
+{"row_number": "1625", "metrics": ["CER"], "params": {}}
+{"row_number": "1627", "metrics": ["WER"], "params": {}}
+{"row_number": "1628", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1629", "metrics": ["CER"], "params": {}}
+{"row_number": "1630", "metrics": ["CER"], "params": {}}
+{"row_number": "1631", "metrics": ["CER"], "params": {}}
+{"row_number": "1632", "metrics": ["CER"], "params": {}}
+{"row_number": "1633", "metrics": ["CER"], "params": {}}
+{"row_number": "1634", "metrics": ["CER"], "params": {}}
+{"row_number": "1635", "metrics": ["CER"], "params": {}}
+{"row_number": "1636", "metrics": ["CER"], "params": {}}
+{"row_number": "1637", "metrics": ["CER"], "params": {}}
+{"row_number": "1638", "metrics": ["CER"], "params": {}}
+{"row_number": "1639", "metrics": ["CER"], "params": {}}
+{"row_number": "1640", "metrics": ["CER"], "params": {}}
+{"row_number": "1641", "metrics": ["CER"], "params": {}}
+{"row_number": "1642", "metrics": ["CER"], "params": {}}
+{"row_number": "1643", "metrics": ["CER"], "params": {}}
+{"row_number": "1644", "metrics": ["CER"], "params": {}}
+{"row_number": "1645", "metrics": ["CER"], "params": {}}
+{"row_number": "1646", "metrics": ["CER"], "params": {}}
+{"row_number": "1647", "metrics": ["CER"], "params": {}}
+{"row_number": "1648", "metrics": ["CER"], "params": {}}
+{"row_number": "1649", "metrics": ["CER"], "params": {}}
+{"row_number": "1650", "metrics": ["CER"], "params": {}}
+{"row_number": "1651", "metrics": ["CER"], "params": {}}
+{"row_number": "1652", "metrics": ["CER"], "params": {}}
+{"row_number": "1653", "metrics": ["CER"], "params": {}}
+{"row_number": "1654", "metrics": ["CER"], "params": {}}
+{"row_number": "1655", "metrics": ["CER"], "params": {}}
+{"row_number": "1656", "metrics": ["CER"], "params": {}}
+{"row_number": "1657", "metrics": ["CER"], "params": {}}
+{"row_number": "1658", "metrics": ["CER"], "params": {}}
+{"row_number": "1690", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1694", "metrics": ["CER"], "params": {}}
+{"row_number": "1699", "metrics": ["CER"], "params": {}}
+{"row_number": "1702", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1704", "metrics": ["CER"], "params": {}}
+{"row_number": "1706", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1707", "metrics": ["CER"], "params": {}}
+{"row_number": "1713", "metrics": ["CER"], "params": {}}
+{"row_number": "1715", "metrics": ["CER"], "params": {}}
+{"row_number": "1718", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1721", "metrics": ["CER"], "params": {}}
+{"row_number": "1723", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1729", "metrics": ["CER"], "params": {}}
+{"row_number": "1739", "metrics": ["CER"], "params": {}}
+{"row_number": "1740", "metrics": ["CER"], "params": {}}
+{"row_number": "1747", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1749", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1753", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1754", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1761", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1764", "metrics": ["CER"], "params": {}}
+{"row_number": "1767", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1770", "metrics": ["CER"], "params": {}}
+{"row_number": "1773", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1774", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1779", "metrics": ["CER"], "params": {}}
+{"row_number": "1780", "metrics": ["CER"], "params": {}}
+{"row_number": "1781", "metrics": ["CER"], "params": {}}
+{"row_number": "1789", "metrics": ["CER"], "params": {}}
+{"row_number": "1792", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1801", "metrics": ["CER"], "params": {}}
+{"row_number": "1804", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1805", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1809", "metrics": ["CER"], "params": {}}
+{"row_number": "1811", "metrics": ["CER"], "params": {}}
+{"row_number": "1816", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1818", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1822", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1823", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1824", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1826", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1832", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1833", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1836", "metrics": ["CER"], "params": {}}
+{"row_number": "1843", "metrics": ["CER"], "params": {}}
+{"row_number": "1844", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1846", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1848", "metrics": ["CER"], "params": {}}
+{"row_number": "1849", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1856", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1859", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1865", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1866", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1867", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1876", "metrics": ["CER"], "params": {}}
+{"row_number": "1882", "metrics": ["CER"], "params": {}}
+{"row_number": "1885", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1887", "metrics": ["CER"], "params": {}}
+{"row_number": "1890", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1893", "metrics": ["CER"], "params": {}}
+{"row_number": "1899", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1904", "metrics": ["CER"], "params": {}}
+{"row_number": "1911", "metrics": ["CER"], "params": {}}
+{"row_number": "1913", "metrics": ["CER"], "params": {}}
+{"row_number": "1914", "metrics": ["CER"], "params": {}}
+{"row_number": "1926", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1939", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1941", "metrics": ["CER"], "params": {}}
+{"row_number": "1947", "metrics": ["CER"], "params": {}}
+{"row_number": "1951", "metrics": ["CER"], "params": {}}
+{"row_number": "1952", "metrics": ["CER"], "params": {}}
+{"row_number": "1958", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1959", "metrics": ["CER"], "params": {}}
+{"row_number": "1961", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1966", "metrics": ["CER"], "params": {}}
+{"row_number": "1968", "metrics": ["CER"], "params": {}}
+{"row_number": "1970", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1971", "metrics": ["CER"], "params": {}}
+{"row_number": "1972", "metrics": ["CER"], "params": {}}
+{"row_number": "1975", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1976", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1977", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1980", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "1990", "metrics": ["CER"], "params": {}}
+{"row_number": "1995", "metrics": ["CER"], "params": {}}
+{"row_number": "2005", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "2017", "metrics": ["CER"], "params": {}}
+{"row_number": "2022", "metrics": ["CER"], "params": {}}
+{"row_number": "2025", "metrics": ["CER"], "params": {}}
+{"row_number": "2028", "metrics": ["CER"], "params": {}}
+{"row_number": "2037", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "2040", "metrics": ["CER"], "params": {}}
+{"row_number": "2043", "metrics": ["CER"], "params": {}}
+{"row_number": "2046", "metrics": ["CER"], "params": {}}
+{"row_number": "2047", "metrics": ["CER"], "params": {}}
+{"row_number": "2049", "metrics": ["CER"], "params": {}}
+{"row_number": "2055", "metrics": ["CER"], "params": {}}
+{"row_number": "2058", "metrics": ["CER"], "params": {}}
+{"row_number": "2060", "metrics": ["CER"], "params": {}}
+{"row_number": "2064", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "2067", "metrics": ["CER"], "params": {}}
+{"row_number": "2068", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "2071", "metrics": ["CER"], "params": {}}
+{"row_number": "2078", "metrics": ["CER"], "params": {}}
+{"row_number": "2079", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "2081", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "2086", "metrics": ["CER"], "params": {}}
+{"row_number": "2088", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "2089", "metrics": ["CER"], "params": {}}
+{"row_number": "2090", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "2100", "metrics": ["CER"], "params": {}}
+{"row_number": "2104", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "2105", "metrics": ["SI-SDR"], "params": {}}
+{"row_number": "2116", "metrics": ["CER"], "params": {}}
+{"row_number": "2179", "metrics": ["RDE"], "params": {"source_text": "这荒山野岭，怎么坏这儿了？"}}
+{"row_number": "2180", "metrics": ["RDE"], "params": {"source_text": "Great stories of different people that you've come in contact with, but man, the wisdom you have is just amazing. It's golden nuggets that every time you speak that we get to hold to. So, um, so I just appreciate you being here. So I got a few questions and then, and then we can just kind of talk back and forth on it, but, um, you know,"}}
+{"row_number": "2181", "metrics": ["RDE"], "params": {"source_text": "张总督不由红了脸，说，那那你总得坐上汽车呀。"}}
+{"row_number": "2182", "metrics": ["RDE"], "params": {"source_text": "我啊，我做记者的那个已经比较遥远了，但是比如我觉得冯克利是一个不错的受访者，他也属于那种相对来说更真诚，但是他可能在今天的这个就是。"}}
+{"row_number": "2183", "metrics": ["RDE"], "params": {"source_text": "Could not pain the conscience if the character did not feel itself free from all time and unalterable by it, so long as it does not deny itself."}}
+{"row_number": "2184", "metrics": ["RDE"], "params": {"source_text": "但但是呢，但是这个事情都是两方面，呃，悲惨的一面呢是就是他炒高了这个身价以后呢，造成了这个。"}}
+{"row_number": "2185", "metrics": ["RDE"], "params": {"source_text": "Yes, I encourage trainees to get strong in these basic exercises and lift a challenging load in the range of three to six repetitions, depending on programming. I even challenge individuals to lift heavy singles, doubles, and triples if they want to lift really heavy weights safely."}}
+{"row_number": "2186", "metrics": ["RDE"], "params": {"source_text": "Now, you have room for optimization here, and I'll come back to that, but generally, that is what's wanted. That is how it should work."}}
+{"row_number": "2187", "metrics": ["RDE"], "params": {"source_text": "Im Gesamt lieber nun über 150.000 und das sind Hightech-Raketen mit einer viel höheren Schlagkraft, viel Zielgenauer. Die könnten die Stromkraftwerke treffen, die könnten die Wasserversorgung treffen. Also die könnten das Land noch mal auf eine ganz andere Art und Weise lahmlegen."}}
+{"row_number": "2188", "metrics": ["RDE"], "params": {"source_text": "\"I got two,\" said Coraline. \"One soul still to go.\""}}
+{"row_number": "2189", "metrics": ["RDE"], "params": {"source_text": "It is not the first time that we have been the recipients, or perhaps I had better say the victims, of the hospitality of certain good ladies. He made a circle in the air with his arm and paused."}}
+{"row_number": "2190", "metrics": ["RDE"], "params": {"source_text": "You're not making a whole lot of money off of those ads. So if you're wrong for a few months and your ads are off, you can literally spend all your profit just trying to get new people in because it's basically eating itself. It's, you know, it's churning over until you get to this equilibrium number, which is typically pretty low. So I've seen this now over and over and over again."}}
+{"row_number": "2191", "metrics": ["RDE"], "params": {"source_text": "可是我要鼓励你，今天你不需要失去盼望，因为耶稣基督就是我们的盼望。 他胜过了死亡，在他没有难撑的事。"}}
+{"row_number": "2192", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 11.154, "semitones": -1}}
+{"row_number": "2193", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 5.213, "semitones": 2}}
+{"row_number": "2194", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 6.784, "semitones": -1}}
+{"row_number": "2195", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 10.661995464852607, "semitones": -3}}
+{"row_number": "2196", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 12.437006802721088, "semitones": -5}}
+{"row_number": "2197", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 11.863015873015874, "semitones": 5}}
+{"row_number": "2198", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 7.936, "semitones": -2}}
+{"row_number": "2199", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 14.343990929705216, "semitones": -6}}
+{"row_number": "2200", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 10.191995464852608, "semitones": 4}}
+{"row_number": "2201", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 10.022993197278911, "semitones": 2}}
+{"row_number": "2202", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 7.323990929705215, "semitones": 1}}
+{"row_number": "2203", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 10.090997732426304, "semitones": -1}}
+{"row_number": "2204", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 11.592993197278911, "semitones": 5}}
+{"row_number": "2205", "metrics": ["frame_pitch", "voiced_miss_rate"], "params": {"seconds": 15.388, "semitones": -3}}
+{"row_number": "2206", "metrics": ["RAE"], "params": {"seconds": 5.011995464852608, "gain": 0.3}}
+{"row_number": "2207", "metrics": ["RAE"], "params": {"seconds": 8.893015873015873, "gain": 1.6}}
+{"row_number": "2208", "metrics": ["RAE"], "params": {"seconds": 5.84, "gain": 0.8}}
+{"row_number": "2209", "metrics": ["RAE"], "params": {"seconds": 5.990997732426304, "gain": 0.3}}
+{"row_number": "2210", "metrics": ["RAE"], "params": {"seconds": 6.912, "gain": 1.8}}
+{"row_number": "2211", "metrics": ["RAE"], "params": {"seconds": 6.016, "gain": 0.8}}
+{"row_number": "2212", "metrics": ["RAE"], "params": {"seconds": 4.48, "gain": 1.5}}
+{"row_number": "2213", "metrics": ["RAE"], "params": {"seconds": 4.224, "gain": 1.9}}
+{"row_number": "2214", "metrics": ["RAE"], "params": {"seconds": 5.366009070294784, "gain": 0.3}}
+{"row_number": "2215", "metrics": ["RAE"], "params": {"seconds": 4.352, "gain": 1.1}}
+{"row_number": "2216", "metrics": ["RAE"], "params": {"seconds": 10.986009070294784, "gain": 1.3}}
+{"row_number": "2217", "metrics": ["RAE"], "params": {"seconds": 12.59796875, "gain": 0.9}}
+{"row_number": "2218", "metrics": ["RAE"], "params": {"seconds": 9.5, "gain": 0.4}}
+{"row_number": "2219", "metrics": ["RAE"], "params": {"seconds": 9.728, "gain": 2.0}}
+{"row_number": "2220", "metrics": ["RAE"], "params": {"seconds": 3.584, "gain": 1.9}}

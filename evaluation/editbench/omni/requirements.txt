@@ -1,0 +1,13 @@
+# Python 3.11; install the CUDA build of torch supported by the vLLM wheel.
+vllm==0.17.0
+torch==2.10.0
+torchaudio==2.10.0
+torchvision==0.25.0
+transformers==4.57.0
+librosa==0.11.0
+numpy==2.2.6
+scipy==1.16.2
+soundfile==0.13.1
+xgrammar==0.1.29
+huggingface_hub==0.35.1
+tokenizers==0.22.1

@@ -1,0 +1,372 @@
+{
+  "T1-01": {
+    "name": "Shape spectral balance",
+    "family": "E8",
+    "rubric": "Shape spectral balance: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T1-02": {
+    "name": "Filter the bandwidth",
+    "family": "E8",
+    "rubric": "Filter the bandwidth: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T1-03": {
+    "name": "Adjust loudness and energy",
+    "family": "E3",
+    "rubric": "Adjust loudness and energy: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T1-04": {
+    "name": "Compress or expand dynamic range",
+    "family": "E8",
+    "rubric": "Compress or expand dynamic range: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T1-05": {
+    "name": "Adjust saturation and distortion",
+    "family": "E8",
+    "rubric": "Adjust saturation and distortion: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T1-06": {
+    "name": "Control reverberation",
+    "family": "E8",
+    "rubric": "Control reverberation: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T1-07": {
+    "name": "Edit the spatial trajectory",
+    "family": "E8",
+    "rubric": "Edit the spatial trajectory: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T1-08": {
+    "name": "Change the room response",
+    "family": "E8",
+    "rubric": "Change the room response: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T1-09": {
+    "name": "Shift horizontal position",
+    "family": "E8",
+    "rubric": "Shift horizontal position: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T1-10": {
+    "name": "Shift elevation",
+    "family": "E8",
+    "rubric": "Shift elevation: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T1-11": {
+    "name": "Change perceived distance",
+    "family": "E8",
+    "rubric": "Change perceived distance: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T10-19": {
+    "name": "Reorder dialogue turns",
+    "family": "E2",
+    "rubric": "Reorder dialogue turns: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T10-20": {
+    "name": "Reorder sound events",
+    "family": "E1",
+    "rubric": "Reorder sound events: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-01": {
+    "name": "Add a sound event",
+    "family": "E1",
+    "rubric": "Add a sound event: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-02": {
+    "name": "Add a sound effect",
+    "family": "E1",
+    "rubric": "Add a sound effect: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-03": {
+    "name": "Add ambience",
+    "family": "E1",
+    "rubric": "Add ambience: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-04": {
+    "name": "Remove a sound event",
+    "family": "E1",
+    "rubric": "Remove a sound event: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-05": {
+    "name": "Remove a sound effect",
+    "family": "E1",
+    "rubric": "Remove a sound effect: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-06": {
+    "name": "Remove ambience",
+    "family": "E1",
+    "rubric": "Remove ambience: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-07": {
+    "name": "Remove foreground",
+    "family": "E1",
+    "rubric": "Remove foreground: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-08": {
+    "name": "Remove background",
+    "family": "E1",
+    "rubric": "Remove background: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-09": {
+    "name": "Isolate a sound event",
+    "family": "E1",
+    "rubric": "Isolate a sound event: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-10": {
+    "name": "Isolate ambience",
+    "family": "E1",
+    "rubric": "Isolate ambience: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-11": {
+    "name": "Extract foreground",
+    "family": "E1",
+    "rubric": "Extract foreground: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-12": {
+    "name": "Extract background",
+    "family": "E1",
+    "rubric": "Extract background: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-13": {
+    "name": "Replace a sound event",
+    "family": "E1",
+    "rubric": "Replace a sound event: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-14": {
+    "name": "Replace a sound effect",
+    "family": "E1",
+    "rubric": "Replace a sound effect: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-15": {
+    "name": "Replace ambience",
+    "family": "E1",
+    "rubric": "Replace ambience: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-16": {
+    "name": "Replace foreground",
+    "family": "E1",
+    "rubric": "Replace foreground: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T2-17": {
+    "name": "Replace background",
+    "family": "E1",
+    "rubric": "Replace background: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T3-01": {
+    "name": "Adjust event intensity",
+    "family": "E1",
+    "rubric": "Adjust event intensity: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T3-02": {
+    "name": "Change event frequency or density",
+    "family": "E1",
+    "rubric": "Change event frequency or density: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T3-03": {
+    "name": "Change the sound-producing material",
+    "family": "E1",
+    "rubric": "Change the sound-producing material: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-02": {
+    "name": "Add an instrument stem",
+    "family": "E6",
+    "rubric": "Add an instrument stem: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-03": {
+    "name": "Add a vocal stem",
+    "family": "E6",
+    "rubric": "Add a vocal stem: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-04": {
+    "name": "Add accompaniment",
+    "family": "E6",
+    "rubric": "Add accompaniment: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-06": {
+    "name": "Remove an instrument stem",
+    "family": "E6",
+    "rubric": "Remove an instrument stem: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-07": {
+    "name": "Remove singing vocals",
+    "family": "E6",
+    "rubric": "Remove singing vocals: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-08": {
+    "name": "Remove accompaniment",
+    "family": "E6",
+    "rubric": "Remove accompaniment: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-10": {
+    "name": "Isolate an instrument stem",
+    "family": "E6",
+    "rubric": "Isolate an instrument stem: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-11": {
+    "name": "Isolate singing vocals",
+    "family": "E6",
+    "rubric": "Isolate singing vocals: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-12": {
+    "name": "Isolate accompaniment",
+    "family": "E6",
+    "rubric": "Isolate accompaniment: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-14-0": {
+    "name": "Replace an instrument stem",
+    "family": "E6",
+    "rubric": "Replace an instrument stem: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-14-1": {
+    "name": "Convert an instrument to singing",
+    "family": "E7",
+    "rubric": "Convert an instrument to singing: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-15": {
+    "name": "Convert singing to an instrument",
+    "family": "E6",
+    "rubric": "Convert singing to an instrument: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T4-17": {
+    "name": "Change the singing voice",
+    "family": "E7",
+    "rubric": "Change the singing voice: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T7-01": {
+    "name": "Add a new speaker",
+    "family": "E2",
+    "rubric": "Add a new speaker: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T7-05": {
+    "name": "Remove speaker",
+    "family": "E2",
+    "rubric": "Remove speaker: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T7-06": {
+    "name": "Remove a speaker in a time span",
+    "family": "E2",
+    "rubric": "Remove a speaker in a time span: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T7-09": {
+    "name": "Extract speaker",
+    "family": "E2",
+    "rubric": "Extract speaker: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T7-10": {
+    "name": "Replace a speaker in a time span",
+    "family": "E2",
+    "rubric": "Replace a speaker in a time span: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T7-11": {
+    "name": "Isolate a speaker in a time span",
+    "family": "E2",
+    "rubric": "Isolate a speaker in a time span: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T8-01": {
+    "name": "Change vocal emotion",
+    "family": "E4",
+    "rubric": "Change vocal emotion: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T8-02": {
+    "name": "Change accent or dialect",
+    "family": "E3",
+    "rubric": "Change accent or dialect: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T8-03": {
+    "name": "Adjust speaking rate",
+    "family": "E3",
+    "rubric": "Adjust speaking rate: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T8-04": {
+    "name": "Shift vocal pitch",
+    "family": "E3",
+    "rubric": "Shift vocal pitch: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T8-05": {
+    "name": "Change tone of delivery",
+    "family": "E3",
+    "rubric": "Change tone of delivery: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T8-07": {
+    "name": "Adjust voice level",
+    "family": "E3",
+    "rubric": "Adjust voice level: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T9-01": {
+    "name": "Insert phrase",
+    "family": "E2",
+    "rubric": "Insert phrase: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T9-02": {
+    "name": "Insert a nonverbal vocal event",
+    "family": "E2",
+    "rubric": "Insert a nonverbal vocal event: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T9-03": {
+    "name": "Delete phrase",
+    "family": "E2",
+    "rubric": "Delete phrase: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T9-04": {
+    "name": "Remove a nonverbal vocal event",
+    "family": "E2",
+    "rubric": "Remove a nonverbal vocal event: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T9-05": {
+    "name": "Replace phrase",
+    "family": "E2",
+    "rubric": "Replace phrase: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T9-06": {
+    "name": "Replace a nonverbal vocal event",
+    "family": "E2",
+    "rubric": "Replace a nonverbal vocal event: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T9-08": {
+    "name": "Rewrite speech in a specified language",
+    "family": "E2",
+    "rubric": "Rewrite speech in a specified language: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T9-09": {
+    "name": "Extract phrase",
+    "family": "E2",
+    "rubric": "Extract phrase: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T9-10": {
+    "name": "Replace sentence",
+    "family": "E2",
+    "rubric": "Replace sentence: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "T9-11": {
+    "name": "Replace segment",
+    "family": "E2",
+    "rubric": "Replace segment: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "bright": {
+    "name": "Adjust brightness",
+    "family": "E5",
+    "rubric": "Adjust brightness: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "distortion": {
+    "name": "Adjust musical distortion",
+    "family": "E5",
+    "rubric": "Adjust musical distortion: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "lyrics": {
+    "name": "Edit lyrics",
+    "family": "E7",
+    "rubric": "Edit lyrics: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "pitch": {
+    "name": "Transpose the music",
+    "family": "E5",
+    "rubric": "Transpose the music: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "tempo": {
+    "name": "Change tempo",
+    "family": "E5",
+    "rubric": "Change tempo: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  },
+  "warm": {
+    "name": "Adjust warmth",
+    "family": "E5",
+    "rubric": "Adjust warmth: check the requested edit against the instruction, the reference implementation and every explicit preservation constraint."
+  }
+}
